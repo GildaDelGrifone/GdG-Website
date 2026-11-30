@@ -1,5 +1,5 @@
 ---
-title: "Presentazione del libro Oltre Dune e serata gioco in sede"
+title: "Oltre Dune: presentazione del libro con Silvia Bernardini e partita a Dune"
 date: 2026-11-30
 cover: "https://media.gildadelgrifonetorino.it/news/presentazione-del-libro-oltre-dune-e-serata-gioco-in-sede/img_1_c9ab1d17.jpg"
 excerpt: "Lunedì 14 dicembre 2026 in sede presentiamo il libro Oltre Dune con Silvia Bernardini; a seguire giochiamo a Dune: Un Gioco di Conquista e Diplomazia."
@@ -9,9 +9,9 @@ excerpt: "Lunedì 14 dicembre 2026 in sede presentiamo il libro Oltre Dune con S
 
 ## Il libro e l'autrice
 
-*Oltre Dune – Attraversare il deserto per immaginare il futuro*, pubblicato a ottobre 2025 da [Edizioni Neverend](http://www.edizionineverend.it/oltre-dune) all'interno della collana "Argomenti", approfondisce le idee, i simboli e i temi dell'opera di Frank Herbert. Attraverso Arrakis e la figura di Paul Atreides, il saggio esplora un'ecologia estrema dove la sopravvivenza è una scelta culturale e un'allegoria del presente, tra scarsità, religione usata come strategia e tecnologia che genera dipendenza. A sessant'anni dalla nascita di Dune, il testo racconta di Fremen che lottano per custodire anziché per dominare e di profeti prigionieri dei loro stessi miti.
+*Oltre Dune – Attraversare il deserto per immaginare il futuro*, pubblicato a ottobre 2025 da [Edizioni Neverend](http://www.edizionineverend.it/oltre-dune) all'interno della collana "Argomenti", approfondisce le idee, i simboli e i temi dell'opera di Frank Herbert. Attraverso Arrakis e la figura di Paul Atreides, il saggio esplora un pianeta interamente ricoperto di sabbia, un'ecologia estrema dove ogni sopravvivenza è una scelta culturale: non solo una visione del futuro, ma un'allegoria del presente, in cui la scarsità diventa linguaggio, la religione strategia e la tecnologia una forma di dipendenza. Racconta di Fremen che combattono per custodire anziché per dominare e di profeti che rischiano di diventare prigionieri dei miti che incarnano. E a sessant'anni di distanza, Dune continua a risuonare come una profezia lucida e inquieta.
 
-L'autrice, Silvia Bernardini, ha iniziato a scrivere di Dune a partire dalla sua tesi di laurea e ha alle spalle fanzine ciclostilate, racconti e riflessioni sul confine tra umano e macchina. La presentazione durerà **30 minuti** e i posti sono senza limite.
+L'autrice, Silvia Bernardini, viene dal mondo delle fanzine ciclostilate, dei racconti di altri mondi e dei dibattiti sul confine tra umano e macchina, e di Dune ha scritto anche nella sua tesi di laurea. La presentazione durerà **30 minuti** e i posti sono senza limite.
 
 ## La partita a Dune
 
@@ -29,4 +29,4 @@ Per organizzare al meglio gli spazi abbiamo creato due eventi distinti sul canal
 
 ---
 
-Prenotatevi sul canale Telegram per la presentazione e, se desiderate giocare, riservate uno dei 3 posti al tavolo. Per partecipare alle serate della Gilda serve la tessera associativa, ma per chi viene per la prima volta l'ingresso è gratis. Ci troviamo nella nostra sede in **Via Ada Negri 8/A** a Torino: per qualsiasi informazione potete scriverci sul nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0). Vi aspettiamo! 🦅
+Per partecipare alle serate della Gilda serve la tessera associativa, ma per chi viene per la prima volta l'ingresso è gratis. Ci troviamo nella nostra sede in **Via Ada Negri 8/A** a Torino: per qualsiasi informazione potete scriverci sul nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0). Vi aspettiamo! 🦅
