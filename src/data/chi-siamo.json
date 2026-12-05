@@ -24,17 +24,19 @@
       "nome": "Massimiliano Bonelli",
       "ruolo": "Consigliere",
       "telegram": "Big_Borzof"
-    }
-  ],
-  "staff": [
+    },
     {
       "nome": "Stefano Cestari",
+      "ruolo": "Consigliere",
       "telegram": "steucestari"
     },
     {
       "nome": "Alberto Colombatto",
+      "ruolo": "Consigliere",
       "telegram": "Alberyc"
-    },
+    }
+  ],
+  "staff": [
     {
       "nome": "Manuele Cometto"
     }
