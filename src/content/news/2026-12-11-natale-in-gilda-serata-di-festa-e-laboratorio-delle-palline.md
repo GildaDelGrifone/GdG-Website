@@ -9,9 +9,9 @@ excerpt: "Venerdì 25 dicembre la Gilda del Grifone apre per Natale in Gilda: ci
 
 ## Cibo da condividere e giochi a tema
 
-Per rendere la serata ancora più conviviale, siete tutti invitati a portare qualcosa da mangiare da condividere con tutti: dai dolci sfiziosi ai biscotti fatti in casa, ogni proposta è la benvenuta.
+Per rendere la serata ancora più conviviale, siete tutti invitati a portare qualcosa di buono da mangiare insieme. Per organizzarci su chi porta cosa, nel canale Chiacchiere del nostro gruppo Telegram trovate il topic [Natale in Gilda 2026](https://t.me/+06kSZLelc-5lMzNk).
 
-Proponete anche giochi a tema natalizio o festivo da intavolare in compagnia! Un'unica richiesta: fate partire la vostra partita una mezz'ora più tardi, così potrete partecipare prima tutti insieme al laboratorio.
+Se vi va, proponete anche un gioco a tema natalizio o festivo da intavolare in compagnia. Un'unica richiesta: fate partire la vostra partita una mezz'ora più tardi, così potrete partecipare prima tutti insieme al laboratorio.
 
 ## Il laboratorio delle palline di Natale
 
@@ -21,4 +21,4 @@ Una volta terminate, le palline decorate andranno ad addobbare l'albero della Gi
 
 ---
 
-La serata è aperta a tutti e per giocare vale sempre la regola che la prima volta in Gilda è gratis. Venite a festeggiare il Natale con noi in **Via Ada Negri 8/A** a Torino, portate qualcosa di buono da condividere, proponete un gioco natalizio e partecipate al laboratorio per decorare insieme l'albero. Per qualsiasi informazione potete scriverci sul nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0): vi aspettiamo! 🦅
+La serata è aperta a tutti e per giocare vale sempre la regola che la prima volta in Gilda è gratis. Venite a festeggiare il Natale con noi in **Via Ada Negri 8/A** a Torino, portate qualcosa di buono da condividere e partecipate al laboratorio per decorare insieme l'albero. Per qualsiasi domanda scriveteci nel topic [Natale in Gilda 2026](https://t.me/+06kSZLelc-5lMzNk) del nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0): vi aspettiamo! 🦅
