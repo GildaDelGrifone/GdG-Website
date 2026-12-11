@@ -11,13 +11,13 @@ excerpt: "Venerdì 25 dicembre la Gilda del Grifone apre per Natale in Gilda: ci
 
 Per rendere la serata ancora più conviviale, siete tutti invitati a portare qualcosa da mangiare da condividere con tutti: dai dolci sfiziosi ai biscotti fatti in casa, ogni proposta è la benvenuta.
 
-Durante la serata siete invitati a proporre giochi a tema natalizio o festivo da intavolare in compagnia. Per permettere a chiunque voglia di prendere parte all'attività di inizio serata, vi chiediamo di far partire la vostra partita una mezz'ora più tardi e partecipare prima tutti insieme al laboratorio.
+Proponete anche giochi a tema natalizio o festivo da intavolare in compagnia! Un'unica richiesta: fate partire la vostra partita una mezz'ora più tardi, così potrete partecipare prima tutti insieme al laboratorio.
 
 ## Il laboratorio delle palline di Natale
 
 Alle ore **21:00** si terrà il laboratorio delle palline di Natale: ognuno potrà creare la propria pallina personalizzata partendo da semplici palline di polistirolo bianche. Non serve portare nulla da casa: le palline, i pennarelli e gli altri materiali li fornisce la Gilda.
 
-Una volta terminate, le palline decorate andranno ad addobbare l'albero della Gilda, componendo insieme un addobbo speciale fatto con le creazioni di ciascuno di voi.
+Una volta terminate, le palline decorate andranno ad addobbare l'albero della Gilda: sarà decorato con le creazioni di ciascuno di voi.
 
 ---
 
