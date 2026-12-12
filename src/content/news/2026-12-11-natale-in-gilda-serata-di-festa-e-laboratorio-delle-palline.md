@@ -21,4 +21,4 @@ Una volta terminate, le palline decorate andranno ad addobbare l'albero della Gi
 
 ---
 
-La serata è aperta a tutti e per giocare vale sempre la regola che la prima volta in Gilda è gratis. Venite a festeggiare il Natale con noi in **Via Ada Negri 8/A** a Torino, portate qualcosa di buono da condividere e partecipate al laboratorio per decorare insieme l'albero. Per qualsiasi domanda scriveteci nel topic [Natale in Gilda 2026](https://t.me/+06kSZLelc-5lMzNk) del nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0): vi aspettiamo! 🦅
+La serata è aperta a tutti e per giocare vale sempre la regola che la prima volta in Gilda è gratis. Venite a festeggiare il Natale con noi in **Via Ada Negri 8/A** a Torino, portate qualcosa di buono da condividere e partecipate al laboratorio per decorare insieme l'albero. Per qualsiasi domanda scriveteci nel topic [Natale in Gilda 2026](https://t.me/+06kSZLelc-5lMzNk) del nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0): vi aspettiamo! 🦅
