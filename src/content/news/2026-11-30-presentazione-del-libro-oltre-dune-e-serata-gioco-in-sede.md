@@ -29,4 +29,4 @@ Per organizzare al meglio gli spazi abbiamo creato due eventi distinti sul canal
 
 ---
 
-Per partecipare alle serate della Gilda serve la tessera associativa, ma per chi viene per la prima volta l'ingresso è gratis. Ci troviamo nella nostra sede in **Via Ada Negri 8/A** a Torino: per qualsiasi informazione potete scriverci sul nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0). Vi aspettiamo! 🦅
+Per partecipare alle serate della Gilda serve la tessera associativa, ma per chi viene per la prima volta l'ingresso è gratis. Ci troviamo nella nostra sede in **Via Ada Negri 8/A** a Torino: per qualsiasi informazione potete scriverci sul nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0). Vi aspettiamo! 🦅

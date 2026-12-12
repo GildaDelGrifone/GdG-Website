@@ -38,4 +38,4 @@ Un grazie ad Andrea e Fabio per la disponibilità e per la bella atmosfera che h
 
 ---
 
-Per il momento non sono previste altre sessioni di Dreamwalkers, ma potete scoprire il gioco sul [sito ufficiale](https://www.dreamwalkers.it). Per non perdere le prossime serate dedicate ai giochi di ruolo, unitevi al nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0). La nostra sede in Via Ada Negri 8/A a Torino è aperta il lunedì, mercoledì e venerdì dalle 20:45 alle 24:00: vi aspettiamo per la prossima avventura 🦅
+Per il momento non sono previste altre sessioni di Dreamwalkers, ma potete scoprire il gioco sul [sito ufficiale](https://www.dreamwalkers.it). Per non perdere le prossime serate dedicate ai giochi di ruolo, unitevi al nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0). La nostra sede in Via Ada Negri 8/A a Torino è aperta il lunedì, mercoledì e venerdì dalle 20:45 alle 24:00: vi aspettiamo per la prossima avventura 🦅

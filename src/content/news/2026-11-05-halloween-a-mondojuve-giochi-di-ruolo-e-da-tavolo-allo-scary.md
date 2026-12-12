@@ -38,4 +38,4 @@ Non eravamo soli in questa impresa: a condividere lo spazio con noi c'erano gli 
 
 ---
 
-Se dopo questa esperienza vi è rimasta la voglia di giocare, la nostra sede è in Via Ada Negri 8/A a Torino: vi aspettiamo il lunedì, il mercoledì e il venerdì dalle 20:45 alle 24:00. Per restare aggiornati sulle nostre attività unitevi al nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0), e per proporre nuove iniziative scrivete a [@Destard](https://t.me/Destard) o [@ManueleAbi](https://t.me/ManueleAbi). A presto al tavolo da gioco! 🦅
+Se dopo questa esperienza vi è rimasta la voglia di giocare, la nostra sede è in Via Ada Negri 8/A a Torino: vi aspettiamo il lunedì, il mercoledì e il venerdì dalle 20:45 alle 24:00. Per restare aggiornati sulle nostre attività unitevi al nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0), e per proporre nuove iniziative scrivete a [@Destard](https://t.me/Destard) o [@ManueleAbi](https://t.me/ManueleAbi). A presto al tavolo da gioco! 🦅

@@ -39,4 +39,4 @@ Un ringraziamento speciale va agli organizzatori [FortunaDado](https://www.insta
 
 ---
 
-Se ci avete conosciuti al ToPlay e volete continuare a giocare con noi, venite a trovarci! La nostra sede è in Via Ada Negri 8/A, a Torino, aperta il lunedì, mercoledì e venerdì dalle 20:45 alle 24:00. Per restare aggiornati o proporre nuove iniziative, unitevi al nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0) o scrivete a [@Destard](https://t.me/Destard) e [@ManueleAbi](https://t.me/ManueleAbi). Vi aspettiamo per la prossima partita 🦅
+Se ci avete conosciuti al ToPlay e volete continuare a giocare con noi, venite a trovarci! La nostra sede è in Via Ada Negri 8/A, a Torino, aperta il lunedì, mercoledì e venerdì dalle 20:45 alle 24:00. Per restare aggiornati o proporre nuove iniziative, unitevi al nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0) o scrivete a [@Destard](https://t.me/Destard) e [@ManueleAbi](https://t.me/ManueleAbi). Vi aspettiamo per la prossima partita 🦅

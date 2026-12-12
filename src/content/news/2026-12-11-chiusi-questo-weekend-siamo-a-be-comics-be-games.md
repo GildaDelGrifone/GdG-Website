@@ -8,4 +8,4 @@ excerpt: "Sabato 12 e domenica 13 dicembre 2026 la sede resta chiusa: la Gilda p
 
 Il motivo è il più bello possibile: partecipiamo a **Be Comics! Be Games! Xmas**, l'edizione natalizia del festival, all'**Oval del Lingotto Fiere** di Torino. Se passate dalla fiera, venite a trovarci!
 
-Le serate in sede riprendono come sempre da lunedì; per ogni aggiornamento seguiteci sul nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0). 🦅
+Le serate in sede riprendono come sempre da lunedì; per ogni aggiornamento seguiteci sul nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0). 🦅

@@ -31,4 +31,4 @@ In base all'attività scelta, aggiungete qualche dettaglio:
 
 ---
 
-Non aspettate l'ultimo momento: scrivete a [@Destard](https://t.me/Destard) e venite con noi a far scoprire i nostri giochi in fiera. Per restare aggiornati, unitevi al nostro [gruppo Telegram](https://t.me/+U5NEyDvN_fMxZTQ0). Vi aspettiamo numerosi per portare alta la bandiera del Grifone! 🦅
+Non aspettate l'ultimo momento: scrivete a [@Destard](https://t.me/Destard) e venite con noi a far scoprire i nostri giochi in fiera. Per restare aggiornati, unitevi al nostro [gruppo Telegram](https://t.me/+_jRRBqqDQdg0NDk0). Vi aspettiamo numerosi per portare alta la bandiera del Grifone! 🦅
