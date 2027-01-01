@@ -35,15 +35,16 @@ export function siteSchema(origin: string): Json[] {
           opens: time(h.open!),
           closes: time(h.close!),
         })),
-      // Aperture straordinarie future (una chiusura prima dell'apertura vale per la notte dopo).
-      specialOpeningHoursSpecification: site.specialHours
+      // Aperture e chiusure straordinarie future (un orario di chiusura prima dell'apertura vale per la notte dopo;
+      // un giorno chiuso si indica con 00:00 – 00:00).
+      specialOpeningHoursSpecification: (site.specialHours as { date: string; open?: string; close?: string; closed?: boolean }[])
         .filter((s) => s.date >= new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome' }).format(new Date()))
         .map((s) => ({
           '@type': 'OpeningHoursSpecification',
           validFrom: s.date,
           validThrough: s.date,
-          opens: time(s.open),
-          closes: time(s.close),
+          opens: s.closed ? '00:00' : time(s.open!),
+          closes: s.closed ? '00:00' : time(s.close!),
         })),
       sameAs: [site.telegramUrl, site.instagramUrl].filter(Boolean),
     },

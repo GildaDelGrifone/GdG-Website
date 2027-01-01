@@ -18,7 +18,7 @@ npm run check    # controllo tipi (astro check)
 
 | Cosa | Dove |
 |---|---|
-| Contatti, orari, aperture straordinarie (`specialHours`), link Telegram e Instagram, link CSV della ludoteca e del catalogo GdR | `src/data/site.json` |
+| Contatti, orari, aperture e chiusure straordinarie (`specialHours`; `"closed": true` per un giorno di chiusura), link Telegram e Instagram, link CSV della ludoteca e del catalogo GdR | `src/data/site.json` |
 | Catalogo GdR (manuali) | Google Sheet, tab **ElencoPubblico** (`site.json` → `gdrCsvUrl`) |
 | Consiglio direttivo e staff | `src/data/chi-siamo.json` |
 | Resoconti serate / News / Collaborazioni | `src/content/{serate,news,collaborazioni}/*.md` |
